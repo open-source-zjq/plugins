@@ -2,6 +2,21 @@
 
 Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest.
 
+## Why this fork exists
+
+This fork of [cursor/plugins](https://github.com/cursor/plugins) makes Lauren Tan’s pstack installable as a native Codex plugin without waiting for the upstream merge. Its `main` branch includes the changes from [upstream PR #1143](https://github.com/cursor/plugins/pull/1143), merged here in [fork PR #1](https://github.com/open-source-zjq/plugins/pull/1). This is an unofficial fork of the Cursor marketplace.
+
+## Install pstack in Codex
+
+In a terminal with a recent Codex CLI, run the following. You don’t need to clone the repository.
+
+```bash
+codex plugin marketplace add open-source-zjq/plugins --ref main
+codex plugin add pstack@cursor-plugins
+```
+
+`cursor-plugins` is the marketplace name declared by this fork. Once installed, start a new Codex session and invoke `$pstack:setup-pstack` to configure model choices or `$pstack:poteto-mode` to use the workflow. See the [Codex adapter guide](pstack/docs/harness/codex.md) for details.
+
 ## Plugins
 
 | `name` | Plugin | Author | Category | `description` (from marketplace) |
